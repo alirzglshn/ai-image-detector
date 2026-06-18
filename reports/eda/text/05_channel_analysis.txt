@@ -1,0 +1,10 @@
+Analysis: Channel Mode Distribution
+
+              count  percentage
+channel_mode                   
+RGB            1000       100.0
+
+Channel Mode by Class
+class         real   ai
+channel_mode           
+RGB            500  500

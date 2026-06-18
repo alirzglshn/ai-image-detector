@@ -1,0 +1,32 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ai-image-detector:latest
+    container_name: ai-image-detector-api
+    ports:
+      - "8000:8000"
+    environment:
+      LOG_LEVEL: "INFO"
+      CORS_ALLOWED_ORIGINS: "http://localhost:3000"
+    # Optional: mount the model from the host instead of baking it into the
+    # image. Useful if you retrain and want to swap the .joblib file without
+    # a rebuild. Comment this out to rely purely on the copy done at build
+    # time (simpler, and what you get by default).
+    # volumes:
+    #   - ./models:/app/models:ro
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health', timeout=3)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+    # Resource limits. Compose v2 enforces these even outside Swarm mode —
+    # tune to whatever the host actually has available.
+    deploy:
+      resources:
+        limits:
+          cpus: "2"
+          memory: 1G

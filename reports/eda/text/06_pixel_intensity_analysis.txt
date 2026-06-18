@@ -1,0 +1,39 @@
+Analysis: Mean Intensity
+Count : 1000
+Mean  : 130.6508
+Std   : 41.8092
+Min   : 3.1919
+25%   : 106.9032
+50%   : 127.7019
+75%   : 155.2583
+Max   : 247.3103
+
+Analysis: Std Intensity
+Count : 1000
+Mean  : 51.6130
+Std   : 15.6899
+Min   : 7.5144
+25%   : 40.7112
+50%   : 50.4357
+75%   : 61.8692
+Max   : 110.8410
+
+Analysis: Min Intensity
+Count : 1000
+Mean  : 8.5300
+Std   : 19.5333
+Min   : 0.0000
+25%   : 0.0000
+50%   : 0.0000
+75%   : 5.0000
+Max   : 191.0000
+
+Analysis: Max Intensity
+Count : 1000
+Mean  : 247.8790
+Std   : 13.7477
+Min   : 144.0000
+25%   : 247.0000
+50%   : 254.0000
+75%   : 255.0000
+Max   : 255.0000

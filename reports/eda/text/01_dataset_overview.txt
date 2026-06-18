@@ -1,0 +1,29 @@
+Analysis: Dataset Overview
+Total Images: 1000
+
+Class Distribution
+       count  percentage
+class                   
+real     500        50.0
+ai       500        50.0
+
+Category Distribution
+            count  percentage
+category                     
+people        200        20.0
+animals       200        20.0
+buildings     200        20.0
+landscapes    200        20.0
+objects       200        20.0
+
+Class × Category Cross-Tabulation
+category  people  animals  buildings  landscapes  objects
+class                                                    
+real         100      100        100         100      100
+ai           100      100        100         100      100
+
+File Extension Distribution
+                count  percentage
+file_extension                   
+jpg               800        80.0
+png               200        20.0

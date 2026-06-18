@@ -1,0 +1,50 @@
+Analysis: Image Width (px)
+Count : 1000
+Mean  : 1395.0850
+Std   : 562.2478
+Min   : 320.0000
+25%   : 768.0000
+50%   : 1920.0000
+75%   : 1920.0000
+Max   : 2835.0000
+
+Analysis: Image Height (px)
+Count : 1000
+Mean  : 1427.2110
+Std   : 840.2778
+Min   : 180.0000
+25%   : 768.0000
+50%   : 1179.5000
+75%   : 1920.0000
+Max   : 4007.0000
+
+Analysis: Megapixels
+Count : 1000
+Mean  : 2.3455
+Std   : 1.9528
+Min   : 0.0576
+25%   : 0.5898
+50%   : 2.0736
+75%   : 3.6864
+Max   : 11.3598
+
+Analysis: Width — by class
+
+       count     mean       std     min     25%     50%     75%     max
+class                                                                  
+real   500.0  1920.00    0.0000  1920.0  1920.0  1920.0  1920.0  1920.0
+ai     500.0   870.17  284.0826   320.0   704.0   768.0  1024.0  2835.0
+
+Analysis: Height — by class
+
+       count      mean       std    min     25%     50%     75%     max
+class                                                                  
+real   500.0  2016.884  770.3598  686.0  1280.0  1549.0  2880.0  3840.0
+ai     500.0   837.538  351.1013  180.0   512.0   768.0  1024.0  4007.0
+
+Analysis: Megapixels — by class
+
+       count    mean     std     min     25%     50%     75%      max
+class                                                                
+real   500.0  3.8724  1.4791  1.3171  2.4576  2.9740  5.5296   7.3728
+ai     500.0  0.8187  0.8803  0.0576  0.3604  0.5898  1.0486  11.3598

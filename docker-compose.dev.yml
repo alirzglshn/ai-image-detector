@@ -1,0 +1,23 @@
+# Development override: live-reload on code changes instead of a static image.
+#
+# Usage:
+#   docker compose -f docker-compose.yml -f docker-compose.dev.yml up --build
+#
+# This mounts ./src over the copy baked into the image and runs uvicorn with
+# --reload, so editing a .py file on the host restarts the app inside the
+# container without rebuilding the image each time.
+
+services:
+  api:
+    command:
+      [
+        "uvicorn",
+        "src.api.main:app",
+        "--host", "0.0.0.0",
+        "--port", "8000",
+        "--reload",
+      ]
+    environment:
+      LOG_LEVEL: "DEBUG"
+    volumes:
+      - ./src:/app/src

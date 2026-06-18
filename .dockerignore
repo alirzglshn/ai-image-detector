@@ -1,0 +1,41 @@
+# Local virtual environment — never ships, the image builds its own.
+aidvenv/
+venv/
+.venv/
+
+# Training data and notebooks are large and irrelevant to the running API.
+data/
+notebooks/
+reports/
+EDA.ipynb
+.ipynb_checkpoints/
+
+# Secrets and machine-specific files.
+.env
+*.env
+
+# Project bookkeeping that has no business inside the image.
+project_tree.txt
+Commands.md
+README.md
+.git/
+.gitignore
+
+# Standard Python/IDE noise.
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.vscode/
+.idea/
+
+# Anything dropped at runtime — never bake user uploads into the image.
+uploads/*
+!uploads/.gitkeep
+
+# Docker's own files don't need to be in their own build context.
+Dockerfile
+docker-compose*.yml
+.dockerignore

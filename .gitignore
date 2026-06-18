@@ -1,0 +1,79 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+
+venv/
+env/
+ENV/
+.venv/
+aidvenv/
+
+# Build artifacts
+
+build/
+dist/
+*.egg-info/
+
+# IDE
+
+.vscode/
+.idea/
+
+# Jupyter
+
+.ipynb_checkpoints/
+
+# Environment variables
+
+.env
+.env.*
+
+# Logs
+
+*.log
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Model artifacts
+
+models/*.joblib
+
+# Uploaded files
+
+uploads/*
+!uploads/.gitkeep
+
+# Generated reports
+
+reports/figures/*.png
+
+# Python cache
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Coverage
+
+.coverage
+htmlcov/
+
+# Temporary files
+
+*.tmp
+*.temp
+
+# SQLite
+
+*.sqlite3
+
+# Local configuration
+
+config.local.py
